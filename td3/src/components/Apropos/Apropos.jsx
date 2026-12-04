@@ -1,5 +1,4 @@
 import styles from "./Apropos.module.css";
-import { Link } from "react-router-dom";
 
 function Apropos() {
   return (
@@ -41,9 +40,9 @@ function Apropos() {
             confortable, agréable et adapté à vos envies.
           </p>
 
-          <Link to="/destinations" className={styles.btn}>
+          <a href="#destinations" className={styles.btn}>
             Découvrir nos destinations
-          </Link>
+          </a>
         </div>
 
       </section>

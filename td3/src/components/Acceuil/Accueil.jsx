@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import styles from "./Accueil.module.css";
 
 function Accueil() {
@@ -26,13 +25,13 @@ function Accueil() {
           </p>
 
           <div className={styles.actions}>
-            <Link to="/destinations" className={styles.btnPrincipal}>
+            <a href="#destinations" className={styles.btnPrincipal}>
               Découvrir nos destinations
-            </Link>
+            </a>
 
-            <Link to="/apropos" className={styles.btnSecondaire}>
+            <a href="#apropos" className={styles.btnSecondaire}>
               En savoir plus
-            </Link>
+            </a>
           </div>
         </div>
 
